@@ -1,0 +1,110 @@
+.completed {
+    text-decoration: line-through;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+    background-image: url('https://oboihd-plus.ucoz.ru/_ph/18/2/355451787.jpg?1759472373');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#task_list {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.task-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #feed00;
+    border: 1px solid #ff0000;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.task-container:hover {
+    background-color: #ff0000;
+}
+
+.task-text {
+    flex-grow: 1;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #000000;
+}
+
+.task-checkbox {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.task-edit,
+.task-remove,
+.task-save {
+    background-color: #ff9d00;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.task-remove {
+    background-color: #dc3545;
+}
+
+.task-edit-input {
+    flex-grow: 1;
+    padding: 6px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+input {
+    align-items: center;
+    justify-content: space-between;
+    background-color: #feed00;
+    border: 1px solid #ff0000;
+    padding: 10px 200px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+#button {
+    background-color: rgb(255, 0, 0);
+    color: #fbff00;
+    border: none;
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 10px;
+}
+
+#input_to_list {
+    width: 400px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
